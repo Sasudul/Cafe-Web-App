@@ -1,0 +1,89 @@
+/* Overall body styling for a cleaner, modern look */
+body {
+  background: url(image/hero-img.png) fixed;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container styling for center alignment and spacing */
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+/* Form styling for better spacing and layout */
+form {
+  width: 100%;
+}
+
+/* Label styling for readability */
+label {
+  display: block;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 8px;
+}
+
+/* Input field styling for modern design */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: border-color 0.3s;
+}
+
+/* Input focus styling for interactive feel */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+/* Submit button styling for a bold, professional look */
+input[type="submit"] {
+  background-color: #4a90e2;
+  color: #ffffff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: background-color 0.3s;
+}
+
+/* Hover effect for submit button */
+input[type="submit"]:hover {
+  background-color: #357ab8;
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+
+  input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+  }
+}
